@@ -22,7 +22,7 @@ cd() {
     builtin cd $lopt $popt $*;
 
     if [[ $iopt -eq 0 ]]; then
-        dirnav -log $OLDPWD;
+        dirnav -log $PWD;
     fi
 }
 
